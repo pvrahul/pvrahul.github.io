@@ -1,0 +1,1540 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rahul Radhakrishnan Potera — Publications &amp; CV | pvrahul.com</title>
+  <meta name="description" content="Publications, patents, research grants, work experience, presentations, and CV of Rahul Radhakrishnan Potera." />
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+            serif: ['Newsreader', 'Georgia', 'serif'],
+          },
+          colors: {
+            ink: '#0f172a',
+            accent: {
+              50: '#f0f7ff',
+              100: '#e0effe',
+              600: '#0b5cad',
+              700: '#094a8c',
+              800: '#0c3b6e',
+            }
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background-color: #f8fafc;
+      color: #0f172a;
+    }
+    .font-display {
+      font-family: 'Newsreader', Georgia, serif;
+    }
+    section[id] {
+      scroll-margin-top: 5.5rem;
+    }
+    .nav-link.active {
+      color: #0b5cad;
+      background-color: #f0f7ff;
+    }
+    .tab-btn.active {
+      background-color: #0f172a;
+      color: #ffffff;
+      border-color: #0f172a;
+    }
+    @media print {
+      header, #search-bar-wrap, .no-print, #mobile-menu {
+        display: none !important;
+      }
+      body {
+        background: #ffffff !important;
+        color: #000000 !important;
+        font-size: 11pt;
+      }
+      .print-card {
+        box-shadow: none !important;
+        border: 1px solid #e2e8f0 !important;
+        break-inside: avoid;
+      }
+      main {
+        max-width: 100% !important;
+        padding: 0 !important;
+      }
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-accent-100 selection:text-accent-800">
+
+  <!-- Sticky Top Navigation -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-slate-200/80">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6">
+      <div class="flex items-center justify-between h-16 gap-3">
+        <a href="#top" class="flex items-center gap-2 shrink-0 group">
+          <span class="inline-flex items-center justify-center w-8 h-8 rounded-lg bg-slate-900 text-white text-xs font-semibold tracking-wider shrink-0 group-hover:bg-accent-700 transition-colors">RP</span>
+          <span class="font-semibold text-slate-900 text-sm sm:text-base tracking-tight whitespace-nowrap">pvrahul.com</span>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden lg:flex items-center gap-0.5 text-[13px] font-medium text-slate-600" aria-label="Primary navigation">
+          <a href="#publications" class="nav-link px-2 py-1.5 rounded-md hover:text-slate-900 hover:bg-slate-100 transition-colors whitespace-nowrap">Publications</a>
+          <a href="#patents" class="nav-link px-2 py-1.5 rounded-md hover:text-slate-900 hover:bg-slate-100 transition-colors whitespace-nowrap">Patents</a>
+          <a href="#grants" class="nav-link px-2 py-1.5 rounded-md hover:text-slate-900 hover:bg-slate-100 transition-colors whitespace-nowrap">Grants</a>
+          <a href="#experience" class="nav-link px-2 py-1.5 rounded-md hover:text-slate-900 hover:bg-slate-100 transition-colors whitespace-nowrap">Experience</a>
+          <a href="#presentations" class="nav-link px-2 py-1.5 rounded-md hover:text-slate-900 hover:bg-slate-100 transition-colors whitespace-nowrap">Presentations</a>
+          <a href="#education" class="nav-link px-2 py-1.5 rounded-md hover:text-slate-900 hover:bg-slate-100 transition-colors whitespace-nowrap">Education</a>
+          <a href="#teaching" class="nav-link px-2 py-1.5 rounded-md hover:text-slate-900 hover:bg-slate-100 transition-colors whitespace-nowrap">Teaching</a>
+          <a href="#reports" class="nav-link px-2 py-1.5 rounded-md hover:text-slate-900 hover:bg-slate-100 transition-colors whitespace-nowrap">Reports</a>
+          <a href="#media" class="nav-link px-2 py-1.5 rounded-md hover:text-slate-900 hover:bg-slate-100 transition-colors whitespace-nowrap">Media</a>
+        </nav>
+
+        <div class="flex items-center gap-2 shrink-0">
+          <button id="print-btn" type="button" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-slate-200 bg-white text-xs sm:text-sm font-medium text-slate-700 hover:bg-slate-50 hover:border-slate-300 transition-colors" title="Print or save CV as PDF">
+            <svg class="w-4 h-4 text-slate-500" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 9V4h12v5M6 18H4a2 2 0 01-2-2v-5a2 2 0 012-2h16a2 2 0 012 2v5a2 2 0 01-2 2h-2M6 14h12v6H6v-6z" />
+            </svg>
+            <span class="hidden sm:inline">Print CV</span>
+          </button>
+
+          <button id="mobile-menu-btn" type="button" class="lg:hidden inline-flex items-center justify-center p-2 rounded-lg border border-slate-200 text-slate-600 hover:bg-slate-100" aria-label="Toggle navigation menu" aria-expanded="false">
+            <svg id="menu-icon-open" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+            <svg id="menu-icon-close" class="w-5 h-5 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu" class="hidden lg:hidden border-t border-slate-200 bg-white px-4 py-3">
+      <div class="grid grid-cols-3 gap-1.5 text-sm font-medium text-slate-700">
+        <a href="#publications" class="mobile-nav-link px-2.5 py-2 rounded-md hover:bg-slate-100">Publications</a>
+        <a href="#patents" class="mobile-nav-link px-2.5 py-2 rounded-md hover:bg-slate-100">Patents</a>
+        <a href="#grants" class="mobile-nav-link px-2.5 py-2 rounded-md hover:bg-slate-100">Grants</a>
+        <a href="#experience" class="mobile-nav-link px-2.5 py-2 rounded-md hover:bg-slate-100">Experience</a>
+        <a href="#presentations" class="mobile-nav-link px-2.5 py-2 rounded-md hover:bg-slate-100">Presentations</a>
+        <a href="#education" class="mobile-nav-link px-2.5 py-2 rounded-md hover:bg-slate-100">Education</a>
+        <a href="#teaching" class="mobile-nav-link px-2.5 py-2 rounded-md hover:bg-slate-100">Teaching</a>
+        <a href="#reports" class="mobile-nav-link px-2.5 py-2 rounded-md hover:bg-slate-100">Reports</a>
+        <a href="#media" class="mobile-nav-link px-2.5 py-2 rounded-md hover:bg-slate-100">Media</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <div id="top" class="bg-white border-b border-slate-200/80">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 py-10 sm:py-14">
+      <div class="flex flex-col gap-6">
+        <div>
+          <p class="text-xs font-semibold uppercase tracking-[0.16em] text-accent-600 mb-2">Publications &amp; Curriculum Vitae</p>
+          <h1 id="hero-name" class="font-display text-3xl sm:text-5xl font-semibold text-slate-900 tracking-tight">Rahul Radhakrishnan Potera</h1>
+          <p id="hero-subtitle" class="mt-3 text-base sm:text-lg text-slate-600 max-w-3xl leading-relaxed">
+            Director of Design Engineering at Alpha and Omega Semiconductor, NC &middot; Ph.D. in Electrical &amp; Computer Engineering, Rutgers University
+          </p>
+        </div>
+
+        <!-- Dynamic Summary Stats -->
+        <div id="stats-grid" class="grid grid-cols-2 sm:grid-cols-5 gap-3 pt-2"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Content -->
+  <main class="max-w-5xl mx-auto px-4 sm:px-6 py-8 sm:py-10 space-y-12">
+
+    <!-- Global Search Bar -->
+    <div id="search-bar-wrap" class="bg-white rounded-xl border border-slate-200 p-3 sm:p-4 shadow-sm">
+      <div class="flex flex-col sm:flex-row sm:items-center gap-3">
+        <div class="relative flex-1">
+          <svg class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35m1.85-5.15a7 7 0 11-14 0 7 7 0 0114 0z" />
+          </svg>
+          <input
+            id="global-search"
+            type="text"
+            placeholder="Search publications, patents, DOIs, companies, conferences, or topics (e.g. JBS, MOSFET, VJFET, Wolfspeed)..."
+            class="w-full pl-10 pr-20 py-2.5 text-sm bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-accent-600/20 focus:border-accent-600 focus:bg-white transition-all"
+            aria-label="Search CV and publications"
+          />
+          <button id="clear-search-btn" type="button" class="hidden absolute right-2.5 top-1/2 -translate-y-1/2 px-2 py-1 text-xs font-medium text-slate-500 hover:text-slate-900 bg-slate-200/70 hover:bg-slate-200 rounded">
+            Clear
+          </button>
+        </div>
+        <div id="search-status" class="text-xs font-medium text-slate-500 shrink-0 px-1"></div>
+      </div>
+    </div>
+
+    <!-- No Results State -->
+    <div id="no-results-banner" class="hidden bg-white rounded-xl border border-slate-200 p-8 text-center">
+      <p class="text-slate-800 font-medium">No matching entries found.</p>
+      <p class="text-sm text-slate-500 mt-1">Try a different keyword, patent number, author, or year.</p>
+      <button id="reset-filters-btn" type="button" class="mt-4 px-4 py-2 text-sm font-medium rounded-lg bg-slate-900 text-white hover:bg-slate-800 transition-colors">
+        Reset Search &amp; Filters
+      </button>
+    </div>
+
+    <!-- 1. Publications -->
+    <section id="publications" class="space-y-5">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3 border-b border-slate-200 pb-3">
+        <div>
+          <h2 class="font-display text-2xl sm:text-3xl font-semibold text-slate-900">Publications</h2>
+          <p class="text-sm text-slate-500 mt-0.5">Peer-reviewed journals, conference proceedings, and dissertations</p>
+        </div>
+        <div id="pub-tabs" class="flex flex-wrap gap-1.5 no-print" role="tablist" aria-label="Filter publications">
+          <button type="button" data-pub-filter="all" class="tab-btn active px-3 py-1.5 rounded-lg border border-slate-200 text-xs font-medium transition-colors">All</button>
+          <button type="button" data-pub-filter="journal" class="tab-btn px-3 py-1.5 rounded-lg border border-slate-200 bg-white text-slate-700 hover:bg-slate-50 text-xs font-medium transition-colors">Journals</button>
+          <button type="button" data-pub-filter="conference" class="tab-btn px-3 py-1.5 rounded-lg border border-slate-200 bg-white text-slate-700 hover:bg-slate-50 text-xs font-medium transition-colors">Conferences</button>
+          <button type="button" data-pub-filter="other" class="tab-btn px-3 py-1.5 rounded-lg border border-slate-200 bg-white text-slate-700 hover:bg-slate-50 text-xs font-medium transition-colors">Other</button>
+        </div>
+      </div>
+      <div id="publications-container" class="space-y-6"></div>
+    </section>
+
+    <!-- 2. Patents -->
+    <section id="patents" class="space-y-5">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3 border-b border-slate-200 pb-3">
+        <div>
+          <h2 class="font-display text-2xl sm:text-3xl font-semibold text-slate-900">Patents</h2>
+          <p class="text-sm text-slate-500 mt-0.5">Granted US &amp; Indian patents and pending US patent applications</p>
+        </div>
+        <div id="patent-tabs" class="flex flex-wrap gap-1.5 no-print" role="tablist" aria-label="Filter patents">
+          <button type="button" data-patent-filter="all" class="tab-btn active px-3 py-1.5 rounded-lg border border-slate-200 text-xs font-medium transition-colors">All</button>
+          <button type="button" data-patent-filter="awarded" class="tab-btn px-3 py-1.5 rounded-lg border border-slate-200 bg-white text-slate-700 hover:bg-slate-50 text-xs font-medium transition-colors">Awarded</button>
+          <button type="button" data-patent-filter="pending" class="tab-btn px-3 py-1.5 rounded-lg border border-slate-200 bg-white text-slate-700 hover:bg-slate-50 text-xs font-medium transition-colors">Pending</button>
+        </div>
+      </div>
+      <div id="patents-container" class="space-y-6"></div>
+    </section>
+
+    <!-- 3. Research Grants -->
+    <section id="grants" class="space-y-5">
+      <div class="border-b border-slate-200 pb-3">
+        <h2 class="font-display text-2xl sm:text-3xl font-semibold text-slate-900">Research Grants</h2>
+        <p class="text-sm text-slate-500 mt-0.5">Principal Investigator awards from the U.S. Department of Energy</p>
+      </div>
+      <div id="grants-container" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+    </section>
+
+    <!-- 4. Work Experience -->
+    <section id="experience" class="space-y-5">
+      <div class="border-b border-slate-200 pb-3">
+        <h2 class="font-display text-2xl sm:text-3xl font-semibold text-slate-900">Work Experience</h2>
+        <p class="text-sm text-slate-500 mt-0.5">Industry leadership and semiconductor device engineering</p>
+      </div>
+      <div id="experience-container" class="space-y-3"></div>
+    </section>
+
+    <!-- 5. Presentations -->
+    <section id="presentations" class="space-y-5">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3 border-b border-slate-200 pb-3">
+        <div>
+          <h2 class="font-display text-2xl sm:text-3xl font-semibold text-slate-900">Presentations</h2>
+          <p class="text-sm text-slate-500 mt-0.5">Invited talks, conference presentations, posters, and thesis defenses</p>
+        </div>
+        <div id="pres-tabs" class="flex flex-wrap gap-1.5 no-print" role="tablist" aria-label="Filter presentations">
+          <button type="button" data-pres-filter="all" class="tab-btn active px-3 py-1.5 rounded-lg border border-slate-200 text-xs font-medium transition-colors">All</button>
+          <button type="button" data-pres-filter="Invited Talk" class="tab-btn px-3 py-1.5 rounded-lg border border-slate-200 bg-white text-slate-700 hover:bg-slate-50 text-xs font-medium transition-colors">Invited Talks</button>
+          <button type="button" data-pres-filter="Conference" class="tab-btn px-3 py-1.5 rounded-lg border border-slate-200 bg-white text-slate-700 hover:bg-slate-50 text-xs font-medium transition-colors">Conference</button>
+          <button type="button" data-pres-filter="Academic" class="tab-btn px-3 py-1.5 rounded-lg border border-slate-200 bg-white text-slate-700 hover:bg-slate-50 text-xs font-medium transition-colors">Academic</button>
+        </div>
+      </div>
+      <div id="presentations-container" class="space-y-2.5"></div>
+    </section>
+
+    <!-- 6. Educational Degrees -->
+    <section id="education" class="space-y-5">
+      <div class="border-b border-slate-200 pb-3">
+        <h2 class="font-display text-2xl sm:text-3xl font-semibold text-slate-900">Educational Degrees</h2>
+      </div>
+      <div id="education-container" class="grid grid-cols-1 md:grid-cols-3 gap-4"></div>
+    </section>
+
+    <!-- 7. Teaching Experience -->
+    <section id="teaching" class="space-y-5">
+      <div class="border-b border-slate-200 pb-3">
+        <h2 class="font-display text-2xl sm:text-3xl font-semibold text-slate-900">Teaching Experience</h2>
+        <p class="text-sm text-slate-500 mt-0.5">Rutgers University</p>
+      </div>
+      <div id="teaching-container" class="grid grid-cols-1 md:grid-cols-2 gap-3.5"></div>
+    </section>
+
+    <!-- 8. Technical Reports -->
+    <section id="reports" class="space-y-5">
+      <div class="border-b border-slate-200 pb-3">
+        <h2 class="font-display text-2xl sm:text-3xl font-semibold text-slate-900">Technical Reports</h2>
+      </div>
+      <div id="reports-container" class="space-y-2.5"></div>
+    </section>
+
+    <!-- 9. Media -->
+    <section id="media" class="space-y-5">
+      <div class="border-b border-slate-200 pb-3">
+        <h2 class="font-display text-2xl sm:text-3xl font-semibold text-slate-900">Media</h2>
+      </div>
+      <div id="media-container" class="space-y-2.5"></div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-slate-200 bg-white mt-16">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 py-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-slate-500">
+      <div>
+        <span class="font-medium text-slate-800">Rahul Radhakrishnan Potera</span> &middot; pvrahul.com
+      </div>
+      <div class="flex items-center gap-4">
+        <a href="#top" class="hover:text-slate-900 transition-colors">Back to top &uarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast for Copy Feedback -->
+  <div id="toast" class="fixed bottom-5 right-5 z-50 hidden bg-slate-900 text-white text-xs font-medium px-3.5 py-2.5 rounded-lg shadow-lg transition-opacity" role="status" aria-live="polite"></div>
+
+  <script>
+    /**
+     * =========================================================================
+     * SITE_DATA — Single source of truth for pvrahul.com
+     * To add or update any publication, patent, role, or talk in the future,
+     * simply edit the structured arrays below.
+     * =========================================================================
+     */
+    const SITE_DATA = {
+      profile: {
+        name: "Rahul Radhakrishnan Potera",
+        domain: "pvrahul.com",
+        subtitle: "Director of Design Engineering at Alpha and Omega Semiconductor, NC · Ph.D. in Electrical & Computer Engineering, Rutgers University"
+      },
+      publications: {
+        journal: [
+          {
+            authors: "P. Steinmann, S. Ganguly, B. Hull, K. Lam, D. H. Lichtenwalner, J.H. Park, R. Potera, J. Richmond, S. H. Ryu, S. Sabri, C. V. Brackle, E. Van Brunt and E. Williams",
+            title: "Improvements to the Analytical Model to Describe UIS Events",
+            venue: "IEEE Transactions on Electron Devices, vol. 69, no. 7, pp. 3848-3853",
+            date: "July 2022",
+            doi: "10.1109/TED.2022.3174516"
+          },
+          {
+            authors: "R. R. Potera and T. J. Han",
+            title: "Silicon Carbide Diodes in Power-Factor Correction Circuits: Device and Circuit Design Aspects",
+            venue: "IEEE Power Electronics Magazine, vol. 6, issue 1, pp. 34-39",
+            date: "March 2019",
+            doi: "10.1109/MPEL.2018.2886105"
+          },
+          {
+            authors: "R. Radhakrishnan and J. H. Zhao",
+            title: "A 2-Dimensional fully analytical model for design of high-voltage junction barrier Schottky (JBS) diodes",
+            venue: "Elsevier Solid State Electronics, vol. 63, issue 1, pp. 167-176",
+            date: "September 2011",
+            doi: "10.1016/j.sse.2011.06.002"
+          },
+          {
+            authors: "R. Radhakrishnan and J. H. Zhao",
+            title: "Monolithic integration of a 4H-Silicon Carbide Vertical JFET and JBS diode",
+            venue: "IEEE Electron Device Letters, vol. 32, issue 6, pp. 785-787",
+            date: "June 2011",
+            doi: "10.1109/LED.2011.2132111"
+          }
+        ],
+        conference: [
+          {
+            authors: "P. Steinmann, M. Atzeri, I.-H. Ji, J. Langan, K. Myers, N. Oldham, J.-H. Park, R. Potera, C. Rinderer, E. Van Brunt",
+            title: "UIS Ruggedness of Parallel 4H-SiC MOSFETs",
+            venue: "Proceedings of the International Conference on Silicon Carbide and Related Materials (ICSCRM), Sorrento, Italy, Solid State Phenomena Vol. 361, pp. 65-69",
+            date: "September 17-22, 2023",
+            doi: "10.4028/www.scientific.net/SSP.361.65"
+          },
+          {
+            authors: "Y. Zheng, R. R. Potera and T. Witt",
+            title: "Characterization of Early Breakdown of SiC MOSFET Gate Oxide Characterized by Voltage Ramp Tests",
+            venue: "Proceedings of the IEEE International Reliability Physics Symposium (IRPS), Monterey, CA",
+            date: "March 21-25, 2021",
+            doi: "10.1109/IRPS46558.2021.9405196"
+          },
+          {
+            authors: "R. R. Potera, T. Witt and Y. Zheng",
+            title: "Analysis of Transient HTRB Leakage in a SiC Field Ring Termination",
+            venue: "Proceedings of the IEEE International Reliability Physics Symposium (IRPS), Dallas, TX",
+            date: "April 28-May 30, 2020",
+            doi: "10.1109/IRPS45951.2020.9129571"
+          },
+          {
+            authors: "R. Radhakrishnan, N. Cueva, T. Witt and R. L. Woodin",
+            title: "Analysis of Forward Surge Performance of SiC Schottky Diodes",
+            venue: "Proceedings of the International Conference on Silicon Carbide and Related Materials (ICSCRM), Washington, DC, Material Science Forum Vol. 924, pp. 621-624",
+            date: "September 17-22, 2017",
+            doi: "10.4028/www.scientific.net/MSF.924.621"
+          },
+          {
+            authors: "G. Dolny, Y. Sheng, Y. Fu, S. Li, R. Radhakrishnan and R. L. Woodin",
+            title: "Multi-Level Trap Assisted Tunneling Model for the Field and Temperature Dependence of SiC-JBS Reverse Leakage Current",
+            venue: "Proceedings of the International Conference on Silicon Carbide and Related Materials (ICSCRM), Washington, DC, Material Science Forum Vol. 924, pp. 601-604",
+            date: "September 17-22, 2017",
+            doi: "10.4028/www.scientific.net/MSF.924.601"
+          },
+          {
+            authors: "R. Radhakrishnan, M. F. MacMillan and R. L. Woodin",
+            title: "Doping engineering to enhance performance of a silicon carbide power device",
+            venue: "Proceedings of the IEEE Wide-Bandgap Power Devices and Applications Workshop (WiPDA), Fayetteville, AR",
+            date: "November 7-9, 2016",
+            doi: "10.1109/WiPDA.2016.7799918"
+          },
+          {
+            authors: "R. Radhakrishnan, T. Witt, S. Lee and R. L. Woodin",
+            title: "Design of Silicon Carbide Devices to Minimize the Impact of Variation of Epitaxial Parameters",
+            venue: "Proceedings of the International Conference on Silicon Carbide and Related Materials (ICSCRM), Giardini Naxos, Italy, Material Science Forum Vol. 858, pp. 177-180",
+            date: "October 4-9, 2015",
+            doi: "10.4028/www.scientific.net/MSF.858.177"
+          },
+          {
+            authors: "R. Radhakrishnan, T. Witt and R. L. Woodin",
+            title: "Temperature dependent design of Silicon Carbide Schottky diodes",
+            venue: "Proceedings of the IEEE Wide-Bandgap Power Devices and Applications Workshop (WiPDA), Knoxville, TN",
+            date: "October 13-16, 2014",
+            doi: "10.1109/WiPDA.2014.6964644"
+          },
+          {
+            authors: "R. Radhakrishnan and J.H. Zhao",
+            title: "Influence of anode layout on the performance of SiC JBS diodes",
+            venue: "Proceedings of the International Conference on Silicon Carbide and Related Materials (ICSCRM), Cleveland, OH, Material Science Forum Vols. 717-720, pp. 937-940",
+            date: "September 11-16, 2011",
+            doi: "10.4028/www.scientific.net/MSF.717-720.937"
+          },
+          {
+            authors: "R. Radhakrishnan and J.H. Zhao",
+            title: "Design of an integrated SiC power switch and flyback diode",
+            venue: "Proceedings of the International Conference on Silicon Carbide and Related Materials (ICSCRM), Cleveland, OH, Material Science Forum Vols. 717-720, pp. 1041-1044",
+            date: "September 11-16, 2011",
+            doi: "10.4028/www.scientific.net/MSF.717-720.1041"
+          },
+          {
+            authors: "K. Sheng, R. Radhakrishnan, Y. Zhang and J.H. Zhao",
+            title: "A Vertical SiC JFET with Monolithically Integrated JBS Diode",
+            venue: "Proceedings of the International Symposium on Power Semiconductor Devices and ICs (ISPSD), Barcelona, Spain",
+            date: "June 14-17, 2009",
+            doi: "10.1109/ISPSD.2009.5158050"
+          }
+        ],
+        other: [
+          {
+            authors: "R. Potera",
+            title: "Gate Oxide field and trade-off of SiC MOSFET performance and reliability",
+            venue: "Published on LinkedIn",
+            date: "January 10, 2021",
+            doi: ""
+          },
+          {
+            authors: "R. Radhakrishnan",
+            title: "A Fresh Engineer's Brief",
+            venue: "IEEE GOLDRush Newsletter, p. 12",
+            date: "March 2012",
+            doi: ""
+          },
+          {
+            authors: "R. Radhakrishnan",
+            title: "A monolithically integrated power JFET and Junction Barrier Schottky diode in 4H silicon carbide",
+            venue: "Ph.D. dissertation submitted to and published at Rutgers University Graduate School",
+            date: "January 2012",
+            doi: ""
+          }
+        ]
+      },
+      patents: {
+        awarded: [
+          {
+            inventors: "R. Potera and T. Witt",
+            title: "Silicon Carbide Mosfet With Optional Asymmetric Gate Clamp",
+            number: "US-11756954B2",
+            date: "Granted 9/12/2023",
+            notes: ""
+          },
+          {
+            inventors: "R. Potera and T. Witt",
+            title: "Silicon Carbide Junction Barrier Schottky Diode With Wave-Shaped Regions",
+            number: "US-11749758",
+            date: "Granted 9/5/2023",
+            notes: ""
+          },
+          {
+            inventors: "J. Cooper and R. Potera",
+            title: "Counter-Doped Silicon Carbide Schottky Barrier Diode",
+            number: "US-11728440-B2",
+            date: "Granted 8/15/2023",
+            notes: ""
+          },
+          {
+            inventors: "R. Potera",
+            title: "Planar MOSFET With Reduced Sensitivity of JFET Resistance to Process Variation",
+            number: "US-11631762-B1",
+            date: "Granted 4/18/2023",
+            notes: ""
+          },
+          {
+            inventors: "R. Potera, V. Pala and T. Witt",
+            title: "Silicon Carbide Planar MOSFET with Wave-Shaped Channel Regions",
+            number: "US-109560695-B1 / US-11605713-B2",
+            date: "Granted 3/24/2021 & 3/14/2023",
+            notes: ""
+          },
+          {
+            inventors: "R. Potera",
+            title: "Silicon Carbide MOSFET With Wave-Shaped Channel Regions",
+            number: "US-11152503-B1",
+            date: "Granted 10/19/2021",
+            notes: ""
+          },
+          {
+            inventors: "R. Radhakrishnan and S. A. Prabhu",
+            title: "Site convertible thermal structure for Circuit Breaker",
+            number: "Indian Patent No. 274307",
+            date: "Granted July 20, 2016",
+            notes: "India Application No. 1514/MUM/2005, filed by Larsen & Toubro Ltd. on December 8, 2005"
+          }
+        ],
+        pending: [
+          {
+            inventors: "R. Potera and A. Agarwal",
+            title: "SiC DMOSFET scaled with higher conductivity source and higher input capacitance",
+            number: "US Patent Application",
+            date: "Filed 5/2026"
+          },
+          {
+            inventors: "R. Potera",
+            title: "Silicon Carbide MOSFETs with staggered grid contacts",
+            number: "US Patent Application",
+            date: "Filed 9/2025"
+          },
+          {
+            inventors: "R. Potera and D. Sheridan",
+            title: "Wave layout for high electron mobility transistors",
+            number: "US App. 19044868",
+            date: "Filed 2/25/2025"
+          },
+          {
+            inventors: "R. Potera, A. Scholtze and S. H. Ryu",
+            title: "Semiconductor devices with length graded channel",
+            number: "US App. 18910403",
+            date: "Filed 10/09/2024"
+          },
+          {
+            inventors: "R. Potera, J. Park, S. Sabri, I. Ji, N. Oldham and T. Harrington",
+            title: "Trenched diode having enhanced forward voltage drop to reverse leakage current tradeoff and method of forming such device",
+            number: "US App. 18830713",
+            date: "Filed 9/11/2024"
+          },
+          {
+            inventors: "R. Potera and S. H. Ryu",
+            title: "Semiconductor devices with drain-source connection for avalanche breakdown",
+            number: "US App. 18826969",
+            date: "Filed 9/6/2024"
+          },
+          {
+            inventors: "M. Sampath, R. Potera and S. H. Ryu",
+            title: "Trench based semiconductor devices with epitaxially regrown layer",
+            number: "US App. 18810026",
+            date: "Filed 8/20/2024"
+          },
+          {
+            inventors: "R. Potera, S. Sabri, Q. Yao, N. Oldham and S. Rogers",
+            title: "Trench-based semiconductor devices with conformal Salicide thickness",
+            number: "US App. 18781526",
+            date: "Filed 7/23/2024"
+          },
+          {
+            inventors: "R. Potera",
+            title: "Semiconductor devices with drain-source avalanche breakdown",
+            number: "US App. 18772731",
+            date: "Filed 7/15/2024"
+          },
+          {
+            inventors: "R. Potera and S. H. Ryu",
+            title: "Trench based semiconductor devices with heterojunction gate",
+            number: "US App. 18738646",
+            date: "Filed 6/10/2024"
+          },
+          {
+            inventors: "R. Potera, I. Ji and S. H. Ryu",
+            title: "Semiconductor devices with gate bus layouts for handling unclamped inductive switching current",
+            number: "US App. 18633985",
+            date: "Filed 5/14/2024"
+          },
+          {
+            inventors: "R. Potera and S. H. Ryu",
+            title: "Vertical JFET semiconductor devices with localized avalanche breakdown",
+            number: "US App. 18633687",
+            date: "Filed 4/12/2024"
+          },
+          {
+            inventors: "R. Potera and P. Saraf",
+            title: "Semiconductor devices having intrinsic gate-to-drain capacitances that are only partly in series with a gate resistor",
+            number: "US App. 18607712",
+            date: "Filed 3/18/2024"
+          },
+          {
+            inventors: "R. Potera",
+            title: "Vertical JFET semiconductor devices with avalanche current ballast resistance",
+            number: "US App. 18607711",
+            date: "Filed 3/18/2024"
+          },
+          {
+            inventors: "R. Potera, T. Harrington, M. Sampath and S. Rogers",
+            title: "SiC VJFET with edge termination for dual tilted gate implants",
+            number: "US App. 18427184",
+            date: "Filed 1/30/2024"
+          },
+          {
+            inventors: "R. Potera and A. Kanale",
+            title: "Monolithic bidirectional JFET switch",
+            number: "US App. 18399226",
+            date: "Filed 12/28/2023"
+          },
+          {
+            inventors: "J. Park, R. Potera, P. Steinmann and I. Ji",
+            title: "Asymmetric edge termination",
+            number: "US App. 18540135",
+            date: "Filed 12/14/2023"
+          },
+          {
+            inventors: "R. Potera, J. Kim and S. Sabri",
+            title: "Power silicon carbide based semiconductor devices with selective jfet implants that are self-aligned with the well regions and methods of making such devices",
+            number: "US App. 18476453",
+            date: "Filed 9/28/2023"
+          },
+          {
+            inventors: "M. Sampath and R. Potera",
+            title: "Protection of mesa edges in semiconductor devices",
+            number: "US App. 18370995",
+            date: "Filed 9/21/2023"
+          },
+          {
+            inventors: "R. Potera, A. Scholtze, J. Shao, E. VanBrunt, P. Steinmann and J. Richmond",
+            title: "Semiconductor transistors having minimum gate to source voltage clamp circuits",
+            number: "US App. 18466031",
+            date: "Filed 9/13/2023"
+          },
+          {
+            inventors: "R. Potera",
+            title: "Silicon Carbide semiconductor devices with superjunctions",
+            number: "US App. 18213500",
+            date: "Filed 6/23/2023"
+          },
+          {
+            inventors: "R. Potera and N. Oldham",
+            title: "Silicon Carbide device with single metalization process for ohmic and Schottky contacts",
+            number: "US App. 18211429",
+            date: "Filed 6/19/2023"
+          },
+          {
+            inventors: "N. Oldham, I. Ji, E. VanBrunt, R. Potera and J. Park",
+            title: "Molybdenum-Based Schottky Barrier Contacts for Silicon Carbide Diodes",
+            number: "US App. 18138240",
+            date: "Filed 4/24/2023"
+          },
+          {
+            inventors: "I. Ji, R. Potera, N. Oldham, Q. Zhou and C. Burkhart",
+            title: "Semiconductor devices with integrated test areas",
+            number: "US App. 18125655",
+            date: "Filed 3/23/2023"
+          },
+          {
+            inventors: "R. Potera and I. Ji",
+            title: "Semiconductor devices with integrated test structures",
+            number: "US App. 18125610",
+            date: "Filed 3/23/2023"
+          },
+          {
+            inventors: "W. Kim, N. Islam, M. Sampath, S. Ryu, R. Potera and I. Ji",
+            title: "Gate trench power semiconductor devices having self-aligned trench shielding regions and related methods",
+            number: "US App. 18093343",
+            date: "Filed 1/5/2023"
+          },
+          {
+            inventors: "R. Potera, M. McCain, M. Sampath and S. Rogers",
+            title: "Semiconductor devices with additional mesa structures for reduced surface roughness",
+            number: "US App. 17977003",
+            date: "Filed 10/31/2022"
+          },
+          {
+            inventors: "R. Potera",
+            title: "Schottky diode with single metallization process for ohmic and schottky contacts",
+            number: "US App. 17957737",
+            date: "Filed 9/30/2022"
+          },
+          {
+            inventors: "M. Sampath, S. Ryu and R. Potera",
+            title: "Contact anneal process in trench/mesa structures using different metal/contact anneal processes",
+            number: "US App. 17848907",
+            date: "Filed 6/25/2022"
+          },
+          {
+            inventors: "R. Potera, S. Rogers and E. VanBrunt",
+            title: "Methods of forming uniformly doped deep implanted regions in Silicon Carbide and Silicon Carbide layers including uniformly doped implanted regions",
+            number: "US App. 17849037",
+            date: "Filed 6/24/2022"
+          },
+          {
+            inventors: "R. Potera, P. Bhuvanesh, S. Sabri, R. Shupbach and J. Shao",
+            title: "Vertical JFET with monolithically integrated lumped gate resistance",
+            number: "US App. 17847410",
+            date: "Filed 6/23/2022"
+          },
+          {
+            inventors: "R. Potera, T. Harrington, E. VanBrunt and M. Sampath",
+            title: "Power semiconductor device with shallow conduction region",
+            number: "US App. 17705172",
+            date: "Filed 3/25/2022"
+          }
+        ]
+      },
+      grants: [
+        {
+          title: "Advanced SiC MOSFET for Automotive Applications",
+          role: "Principal Investigator",
+          agency: "U.S. Department of Energy — 2017 SBIR Phase-1 Grant",
+          amount: "$149,652",
+          contract: "DE-SC0017756",
+          year: "2017"
+        },
+        {
+          title: "Integrated Silicon Carbide Power Electronic Block",
+          role: "Principal Investigator",
+          agency: "U.S. Department of Energy — 2016 SBIR Phase-1 Grant",
+          amount: "$149,951.74",
+          contract: "DE-SC0015991",
+          year: "2016"
+        }
+      ],
+      experience: [
+        {
+          role: "Director of Design Engineering",
+          organization: "Alpha and Omega Semiconductor",
+          location: "NC",
+          period: "June 2024 – Present",
+          current: true
+        },
+        {
+          role: "Device Engineering Manager",
+          organization: "Wolfspeed",
+          location: "Durham, NC",
+          period: "September 2021 – April 2024",
+          current: false
+        },
+        {
+          role: "Device Development Manager",
+          organization: "SemiQ",
+          location: "Lake Forest, CA",
+          period: "November 2019 – June 2021",
+          current: false
+        },
+        {
+          role: "Principal Device Scientist",
+          organization: "Global Power Technologies Group",
+          location: "Lake Forest, CA",
+          period: "March 2014 – November 2019",
+          current: false
+        },
+        {
+          role: "ESD Design Engineer",
+          organization: "Texas Instruments Analog Technology Development",
+          location: "Dallas, TX",
+          period: "January 2012 – February 2014",
+          current: false
+        },
+        {
+          role: "Research Intern",
+          organization: "Global Power Device Co.",
+          location: "Irvine, CA",
+          period: "June 2011 – August 2011",
+          current: false
+        },
+        {
+          role: "Engineer / Management Trainee",
+          organization: "Switchgear Design & Development Center, Larsen & Toubro Ltd.",
+          location: "Mumbai, India",
+          period: "August 2004 – August 2005",
+          current: false
+        },
+        {
+          role: "Intern, Transformer Division",
+          organization: "TELK Ltd.",
+          location: "Angamally, Kerala, India",
+          period: "June 2003",
+          current: false
+        },
+        {
+          role: "Intern, Electrolytic Capacitor Division",
+          organization: "KELTRON Ltd.",
+          location: "Kallyassery, Kerala, India",
+          period: "June 2002",
+          current: false
+        }
+      ],
+      presentations: [
+        {
+          title: "Semiconductor R&D for applications in HV Power Electronics",
+          details: "Talk given by invitation of the faculty at Amrita Vishwa Vidyapeetham, Chennai, India",
+          date: "June 14, 2021",
+          category: "Invited Talk"
+        },
+        {
+          title: "Some topics on Silicon Carbide Power Devices",
+          details: "Talk given by invitation at Cree Wolfspeed, Durham, NC, USA",
+          date: "April 29, 2021",
+          category: "Invited Talk"
+        },
+        {
+          title: "Analysis of Transient HTRB Leakage in a SiC Field Ring Termination",
+          details: "Poster and virtual talk at the IEEE International Reliability Physics Symposium (IRPS), Dallas, TX",
+          date: "April 28-May 30, 2020",
+          category: "Conference"
+        },
+        {
+          title: "SiC MOSFETs for Power Applications",
+          details: "Talk at the Applied Power Electronics Conference (APEC), Tampa, FL",
+          date: "March 26-30, 2017",
+          category: "Conference"
+        },
+        {
+          title: "Doping Engineering to Enhance Performance of a SiC Power Device",
+          details: "Talk at the IEEE Wide-Bandgap Power Devices and Applications Workshop (WiPDA), Fayetteville, AR",
+          date: "November 7-9, 2016",
+          category: "Conference"
+        },
+        {
+          title: "Advances in High Voltage Power Semiconductor Devices",
+          details: "Talk given by invitation at Payyannur College of Engineering and Technology, Kannur, Kerala, India",
+          date: "February 9, 2016",
+          category: "Invited Talk"
+        },
+        {
+          title: "Design of Silicon Carbide Devices to Improve Robustness to Epitaxial Variation",
+          details: "Poster presented at the International Conference on Silicon Carbide and Related Materials (ICSCRM), Giardini Naxos, Italy",
+          date: "October 8, 2015",
+          category: "Conference"
+        },
+        {
+          title: "Temperature Dependent Analytical Design of Silicon Carbide Schottky Diodes",
+          details: "Talk at the IEEE Wide-Bandgap Power Devices and Applications Workshop (WiPDA), Knoxville, TN",
+          date: "October 13-16, 2014",
+          category: "Conference"
+        },
+        {
+          title: "A monolithically integrated power JFET and Junction Barrier Schottky diode in 4H silicon carbide",
+          details: "Ph.D. dissertation defense at Rutgers University, Piscataway, NJ",
+          date: "December 19, 2011",
+          category: "Academic"
+        },
+        {
+          title: "Design and monolithic integration of SiC JFET and diode",
+          details: "Talk given by invitation at SemiSouth Laboratories, Starkville, Mississippi",
+          date: "October 3, 2011",
+          category: "Invited Talk"
+        },
+        {
+          title: "Influence of anode layout on the performance of SiC JBS diodes",
+          details: "Poster presented at the International Conference on Silicon Carbide and Related Materials (ICSCRM), Cleveland, OH",
+          date: "September 13, 2011",
+          category: "Conference"
+        },
+        {
+          title: "Design of an integrated SiC power switch and flyback diode",
+          details: "Talk at the International Conference on Silicon Carbide and Related Materials (ICSCRM), Cleveland, OH",
+          date: "September 13, 2011",
+          category: "Conference"
+        },
+        {
+          title: "High voltage power switches and rectifiers",
+          details: "Talk given by invitation at Texas Instruments Analog Technology Development, Dallas, TX",
+          date: "September 9, 2011",
+          category: "Invited Talk"
+        },
+        {
+          title: "Modeling, design and development of SiC power devices",
+          details: "Talk given by invitation at Global Power Device Company, Irvine, CA",
+          date: "August 23, 2011",
+          category: "Invited Talk"
+        },
+        {
+          title: "SiC: Second (Power) Electronics Revolution",
+          details: "Poster presented at Electrical Engineering Department at Rutgers University",
+          date: "April 30, 2011",
+          category: "Academic"
+        },
+        {
+          title: "Compound Semiconductor device applications in Power Electronics",
+          details: "Talk given by invitation of Electrical Engineering Association at NIT Calicut",
+          date: "February 19, 2009",
+          category: "Invited Talk"
+        },
+        {
+          title: "4H-SiC Merged PIN Schottky-barrier (MPS) diodes",
+          details: "Talk given in fulfilment of Master's Degree requirements at the Electrical Engineering Department of Rutgers University",
+          date: "May 9, 2007",
+          category: "Academic"
+        }
+      ],
+      education: [
+        {
+          degree: "Doctor of Philosophy (Ph.D.)",
+          field: "Electrical & Computer Engineering",
+          institution: "Rutgers, The State University of New Jersey, USA",
+          date: "January 2012"
+        },
+        {
+          degree: "Master of Science (M.S.)",
+          field: "Electrical & Computer Engineering",
+          institution: "Rutgers, The State University of New Jersey, USA",
+          date: "October 2009"
+        },
+        {
+          degree: "Bachelor of Technology (with Distinction)",
+          field: "Electrical & Electronics Engineering",
+          institution: "National Institute of Technology, Calicut, India",
+          date: "August 2004"
+        }
+      ],
+      teaching: [
+        {
+          role: "Course & Examination Designer and Lecturer",
+          course: "Pre-Calculus — Engineers of the Future Program",
+          institution: "Rutgers University",
+          terms: "Summers 2011, 2010 & 2009"
+        },
+        {
+          role: "Lecturer",
+          course: "General Physics Lab (206)",
+          institution: "Rutgers University",
+          terms: "Fall 2011, Spring 2011, Fall 2010, Spring 2010, Fall 2009, Spring 2007"
+        },
+        {
+          role: "Teaching Assistant",
+          course: "Pre-Calculus — Engineers of the Future Program",
+          institution: "Rutgers University",
+          terms: "Summer 2008"
+        },
+        {
+          role: "Lecturer",
+          course: "Analytical Physics Lab (229)",
+          institution: "Rutgers University",
+          terms: "Summer 2007, Fall 2005"
+        },
+        {
+          role: "Teaching Assistant",
+          course: "Extended Analytical Physics Lab (115)",
+          institution: "Rutgers University",
+          terms: "Fall 2006"
+        },
+        {
+          role: "Teaching Assistant",
+          course: "Computer Applications for Business (170)",
+          institution: "Rutgers University",
+          terms: "Fall 2006, Spring 2006, Fall 2005"
+        }
+      ],
+      reports: [
+        {
+          title: "SAS-based principal component analysis and identification of clustering in a given data-set",
+          details: 'Submitted as part of "Interpretation of Data", a Statistics graduate course at Rutgers',
+          date: "December 2010"
+        },
+        {
+          title: "Study of dependence of SiC VJFET performance and parameter distributions on SiC Wafer specifications",
+          details: "Submitted to Dow Corning Corporation",
+          date: "April 2010"
+        },
+        {
+          title: "Design of a Robust, Non-uniform, Guard Ring Edge Termination for Near-theoretical 5.9-kV 4H-SiC JBS Diodes",
+          details: "Jun Hu, Gokul Ramamani, Rahul Radhakrishnan, Jian Wu, Jian H. Zhao, Xueqing Li, Xiaohui Wang, and Leonid Fursin",
+          date: "February 2008"
+        },
+        {
+          title: "Study of dependence of forward voltage drift in SiC bipolar devices on a honeycomb structure etched on the substrate",
+          details: "Submitted to Dow Corning Corporation",
+          date: "November 2007"
+        },
+        {
+          title: "4H-SiC merged PIN/Schottky (MPS) diodes",
+          details: "Submitted to Department of Electrical Engineering at Rutgers University",
+          date: "July 2007"
+        },
+        {
+          title: "Design of circuit for SiC FET gate driver and its PCB implementation",
+          details: "Submitted in fulfilment of Graduate Special Problems at Rutgers University",
+          date: "January 2006"
+        },
+        {
+          title: "Study of the hard disk drive and the design of the control systems that control disk dynamics",
+          details: "Submitted in fulfilment of senior year project at NIT Calicut",
+          date: "April 2004"
+        },
+        {
+          title: "Library Catalog Search",
+          details: "Submitted in fulfilment of junior year mini-project at NIT Calicut",
+          date: "March 2003"
+        },
+        {
+          title: "Relativistic Transistor",
+          details: "Submitted in fulfilment of junior year seminar at NIT Calicut",
+          date: "February 2003"
+        }
+      ],
+      media: [
+        {
+          title: 'Selected as a notable blog at Scientia Pro Publica — 12th Edition for the "A Posteriori" article "Charges on Sticky Tapes"',
+          date: "September 21, 2009"
+        },
+        {
+          title: "Organised an Energy Seminar at NIT Calicut as IEEE Student Branch Chair",
+          date: "March 29, 2004"
+        },
+        {
+          title: 'Wrote a letter to the Editor of "The Hindu" on the need to use Nuclear Energy',
+          date: "September 5, 2002"
+        }
+      ]
+    };
+
+    // State
+    const state = {
+      query: "",
+      pubFilter: "all",
+      patentFilter: "all",
+      presFilter: "all"
+    };
+
+    // Helpers
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#39;");
+    }
+
+    function highlightSelfName(authorsStr) {
+      const safe = escapeHtml(authorsStr);
+      return safe.replace(
+        /\b(R\.\s*R\.\s*Potera|R\.\s*Potera|R\.\s*Radhakrishnan|Rahul\s+Radhakrishnan)\b/g,
+        '<span class="font-semibold text-slate-900">$1</span>'
+      );
+    }
+
+    function matchesQuery(fields) {
+      if (!state.query) return true;
+      const q = state.query.toLowerCase();
+      return fields.some(f => f && String(f).toLowerCase().includes(q));
+    }
+
+    let toastTimer = null;
+    function showToast(msg) {
+      const el = document.getElementById("toast");
+      el.textContent = msg;
+      el.classList.remove("hidden");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => el.classList.add("hidden"), 2200);
+    }
+
+    function copyText(text, label) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(() => showToast("Copied " + label)).catch(() => fallbackCopy(text, label));
+      } else {
+        fallbackCopy(text, label);
+      }
+    }
+
+    function fallbackCopy(text, label) {
+      const ta = document.createElement("textarea");
+      ta.value = text;
+      ta.style.position = "fixed";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand("copy");
+        showToast("Copied " + label);
+      } catch (e) {
+        showToast("Could not copy");
+      }
+      document.body.removeChild(ta);
+    }
+
+    // Render Hero Stats
+    function renderStats() {
+      const totalPubs = SITE_DATA.publications.journal.length + SITE_DATA.publications.conference.length + SITE_DATA.publications.other.length;
+      const stats = [
+        { label: "Publications", value: totalPubs, href: "#publications" },
+        { label: "Patents Awarded", value: SITE_DATA.patents.awarded.length, href: "#patents" },
+        { label: "Patents Pending", value: SITE_DATA.patents.pending.length, href: "#patents" },
+        { label: "Presentations", value: SITE_DATA.presentations.length, href: "#presentations" },
+        { label: "DOE SBIR Grants", value: SITE_DATA.grants.length, href: "#grants" }
+      ];
+      const grid = document.getElementById("stats-grid");
+      grid.innerHTML = stats.map(s => `
+        <a href="${s.href}" class="group rounded-xl border border-slate-200 bg-slate-50/70 hover:bg-accent-50 hover:border-accent-600/30 px-4 py-3 transition-all">
+          <div class="text-2xl font-bold text-slate-900 group-hover:text-accent-700">${s.value}</div>
+          <div class="text-xs font-medium text-slate-500 mt-0.5">${s.label}</div>
+        </a>
+      `).join("");
+    }
+
+    // Render Publications
+    function renderPublications() {
+      const groups = [
+        { key: "journal", label: "Peer-reviewed Journal", items: SITE_DATA.publications.journal },
+        { key: "conference", label: "Peer-reviewed Conference Proceedings", items: SITE_DATA.publications.conference },
+        { key: "other", label: "Other", items: SITE_DATA.publications.other }
+      ];
+
+      let html = "";
+      let visibleCount = 0;
+
+      groups.forEach(group => {
+        if (state.pubFilter !== "all" && state.pubFilter !== group.key) return;
+        const filtered = group.items.filter(item =>
+          matchesQuery([item.authors, item.title, item.venue, item.date, item.doi, group.label])
+        );
+        if (filtered.length === 0) return;
+        visibleCount += filtered.length;
+
+        html += `
+          <div class="space-y-3">
+            <h3 class="text-xs font-semibold uppercase tracking-wider text-slate-500 flex items-center gap-2">
+              <span>${escapeHtml(group.label)}</span>
+              <span class="px-2 py-0.5 rounded-full bg-slate-200/70 text-slate-700 text-[11px]">${filtered.length}</span>
+            </h3>
+            <ol class="space-y-3">
+              ${filtered.map((item, idx) => `
+                <li class="print-card bg-white rounded-xl border border-slate-200/90 p-4 sm:p-5 hover:border-slate-300 transition-colors">
+                  <div class="flex items-start gap-3">
+                    <span class="text-xs font-semibold text-slate-400 tabular-nums mt-1 shrink-0 w-5">${idx + 1}.</span>
+                    <div class="min-w-0 flex-1 space-y-1.5">
+                      <h4 class="text-sm sm:text-[15px] font-semibold text-slate-900 leading-snug">${escapeHtml(item.title)}</h4>
+                      <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">${highlightSelfName(item.authors)}</p>
+                      <div class="flex flex-wrap items-center gap-x-3 gap-y-1.5 pt-0.5 text-xs text-slate-500">
+                        <span class="italic text-slate-700">${escapeHtml(item.venue)}</span>
+                        <span class="text-slate-300">&bull;</span>
+                        <span class="font-medium text-slate-600">${escapeHtml(item.date)}</span>
+                        ${item.doi ? `
+                          <a href="https://doi.org/${encodeURIComponent(item.doi)}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-accent-50 text-accent-700 hover:bg-accent-100 font-mono text-[11px] transition-colors">
+                            DOI: ${escapeHtml(item.doi)}
+                            <svg class="w-3 h-3" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                          </a>
+                          <button type="button" data-copy-text="${escapeHtml(item.doi)}" data-copy-label="DOI" class="copy-btn no-print text-[11px] text-slate-400 hover:text-slate-700 underline underline-offset-2">Copy DOI</button>
+                        ` : ""}
+                      </div>
+                    </div>
+                  </div>
+                </li>
+              `).join("")}
+            </ol>
+          </div>
+        `;
+      });
+
+      const sec = document.getElementById("publications");
+      const container = document.getElementById("publications-container");
+      if (visibleCount === 0 && state.query) {
+        sec.classList.add("hidden");
+      } else {
+        sec.classList.remove("hidden");
+        container.innerHTML = html || '<p class="text-sm text-slate-500">No publications in this category.</p>';
+      }
+      return visibleCount;
+    }
+
+    // Render Patents
+    function renderPatents() {
+      const groups = [
+        { key: "awarded", label: "Patents Awarded", badgeClass: "bg-emerald-50 text-emerald-700 border-emerald-200", items: SITE_DATA.patents.awarded },
+        { key: "pending", label: "Patents Pending", badgeClass: "bg-amber-50 text-amber-800 border-amber-200", items: SITE_DATA.patents.pending }
+      ];
+
+      let html = "";
+      let visibleCount = 0;
+
+      groups.forEach(group => {
+        if (state.patentFilter !== "all" && state.patentFilter !== group.key) return;
+        const filtered = group.items.filter(item =>
+          matchesQuery([item.inventors, item.title, item.number, item.date, item.notes, group.label])
+        );
+        if (filtered.length === 0) return;
+        visibleCount += filtered.length;
+
+        html += `
+          <div class="space-y-3">
+            <h3 class="text-xs font-semibold uppercase tracking-wider text-slate-500 flex items-center gap-2">
+              <span>${escapeHtml(group.label)}</span>
+              <span class="px-2 py-0.5 rounded-full bg-slate-200/70 text-slate-700 text-[11px]">${filtered.length}</span>
+            </h3>
+            <div class="grid grid-cols-1 gap-2.5">
+              ${filtered.map((item, idx) => `
+                <div class="print-card bg-white rounded-xl border border-slate-200/90 p-4 hover:border-slate-300 transition-colors">
+                  <div class="flex flex-col sm:flex-row sm:items-start justify-between gap-2">
+                    <div class="flex items-start gap-3 min-w-0">
+                      <span class="text-xs font-semibold text-slate-400 tabular-nums mt-0.5 shrink-0 w-5">${idx + 1}.</span>
+                      <div class="min-w-0 space-y-1">
+                        <h4 class="text-sm font-semibold text-slate-900 leading-snug">${escapeHtml(item.title)}</h4>
+                        <p class="text-xs sm:text-sm text-slate-600">${highlightSelfName(item.inventors)}</p>
+                        ${item.notes ? `<p class="text-xs text-slate-500">${escapeHtml(item.notes)}</p>` : ""}
+                      </div>
+                    </div>
+                    <div class="flex sm:flex-col items-center sm:items-end gap-1.5 pl-8 sm:pl-0 shrink-0">
+                      <span class="inline-flex items-center px-2.5 py-0.5 rounded-md border text-[11px] font-mono font-medium ${group.badgeClass}">${escapeHtml(item.number)}</span>
+                      <span class="text-xs text-slate-500">${escapeHtml(item.date)}</span>
+                    </div>
+                  </div>
+                </div>
+              `).join("")}
+            </div>
+          </div>
+        `;
+      });
+
+      const sec = document.getElementById("patents");
+      const container = document.getElementById("patents-container");
+      if (visibleCount === 0 && state.query) {
+        sec.classList.add("hidden");
+      } else {
+        sec.classList.remove("hidden");
+        container.innerHTML = html || '<p class="text-sm text-slate-500">No patents in this category.</p>';
+      }
+      return visibleCount;
+    }
+
+    // Render Grants
+    function renderGrants() {
+      const filtered = SITE_DATA.grants.filter(g =>
+        matchesQuery([g.title, g.role, g.agency, g.amount, g.contract, g.year])
+      );
+      const sec = document.getElementById("grants");
+      const container = document.getElementById("grants-container");
+      if (filtered.length === 0 && state.query) {
+        sec.classList.add("hidden");
+        return 0;
+      }
+      sec.classList.remove("hidden");
+      container.innerHTML = filtered.map(g => `
+        <div class="print-card bg-white rounded-xl border border-slate-200/90 p-5 flex flex-col justify-between gap-3">
+          <div class="space-y-1.5">
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-xs font-semibold uppercase tracking-wider text-accent-600">${escapeHtml(g.role)}</span>
+              <span class="text-sm font-bold text-slate-900 bg-slate-100 px-2.5 py-0.5 rounded-md">${escapeHtml(g.amount)}</span>
+            </div>
+            <h3 class="text-base font-semibold text-slate-900 leading-snug">${escapeHtml(g.title)}</h3>
+            <p class="text-sm text-slate-600">${escapeHtml(g.agency)}</p>
+          </div>
+          <div class="pt-2 border-t border-slate-100 flex items-center justify-between text-xs text-slate-500">
+            <span class="font-mono">Contract: ${escapeHtml(g.contract)}</span>
+            <span>${escapeHtml(g.year)}</span>
+          </div>
+        </div>
+      `).join("");
+      return filtered.length;
+    }
+
+    // Render Experience
+    function renderExperience() {
+      const filtered = SITE_DATA.experience.filter(e =>
+        matchesQuery([e.role, e.organization, e.location, e.period])
+      );
+      const sec = document.getElementById("experience");
+      const container = document.getElementById("experience-container");
+      if (filtered.length === 0 && state.query) {
+        sec.classList.add("hidden");
+        return 0;
+      }
+      sec.classList.remove("hidden");
+      container.innerHTML = filtered.map(e => `
+        <div class="print-card bg-white rounded-xl border ${e.current ? "border-accent-600/40 ring-1 ring-accent-600/10" : "border-slate-200/90"} p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+          <div>
+            <div class="flex items-center gap-2 flex-wrap">
+              <h3 class="text-sm sm:text-base font-semibold text-slate-900">${escapeHtml(e.role)}</h3>
+              ${e.current ? '<span class="px-2 py-0.5 rounded-full bg-accent-50 text-accent-700 text-[11px] font-semibold">Current</span>' : ""}
+            </div>
+            <p class="text-sm text-slate-600 mt-0.5">${escapeHtml(e.organization)} <span class="text-slate-400">&middot;</span> ${escapeHtml(e.location)}</p>
+          </div>
+          <div class="text-xs sm:text-sm font-medium text-slate-500 shrink-0">${escapeHtml(e.period)}</div>
+        </div>
+      `).join("");
+      return filtered.length;
+    }
+
+    // Render Presentations
+    function renderPresentations() {
+      const filtered = SITE_DATA.presentations.filter(p => {
+        if (state.presFilter !== "all" && p.category !== state.presFilter) return false;
+        return matchesQuery([p.title, p.details, p.date, p.category]);
+      });
+      const sec = document.getElementById("presentations");
+      const container = document.getElementById("presentations-container");
+      if (filtered.length === 0 && state.query) {
+        sec.classList.add("hidden");
+        return 0;
+      }
+      sec.classList.remove("hidden");
+      const badgeStyles = {
+        "Invited Talk": "bg-indigo-50 text-indigo-700 border-indigo-200",
+        "Conference": "bg-sky-50 text-sky-700 border-sky-200",
+        "Academic": "bg-slate-100 text-slate-700 border-slate-200"
+      };
+      container.innerHTML = filtered.length ? filtered.map((p, idx) => `
+        <div class="print-card bg-white rounded-xl border border-slate-200/90 p-4 flex flex-col sm:flex-row sm:items-start justify-between gap-2">
+          <div class="flex items-start gap-3 min-w-0">
+            <span class="text-xs font-semibold text-slate-400 tabular-nums mt-0.5 shrink-0 w-5">${idx + 1}.</span>
+            <div class="min-w-0">
+              <h3 class="text-sm font-semibold text-slate-900 leading-snug">${escapeHtml(p.title)}</h3>
+              <p class="text-xs sm:text-sm text-slate-600 mt-0.5">${escapeHtml(p.details)}</p>
+            </div>
+          </div>
+          <div class="flex sm:flex-col items-center sm:items-end gap-1.5 pl-8 sm:pl-0 shrink-0">
+            <span class="inline-flex items-center px-2 py-0.5 rounded-md border text-[11px] font-medium ${badgeStyles[p.category] || badgeStyles.Academic}">${escapeHtml(p.category)}</span>
+            <span class="text-xs text-slate-500">${escapeHtml(p.date)}</span>
+          </div>
+        </div>
+      `).join("") : '<p class="text-sm text-slate-500">No presentations in this category.</p>';
+      return filtered.length;
+    }
+
+    // Render Education
+    function renderEducation() {
+      const filtered = SITE_DATA.education.filter(ed =>
+        matchesQuery([ed.degree, ed.field, ed.institution, ed.date])
+      );
+      const sec = document.getElementById("education");
+      const container = document.getElementById("education-container");
+      if (filtered.length === 0 && state.query) {
+        sec.classList.add("hidden");
+        return 0;
+      }
+      sec.classList.remove("hidden");
+      container.innerHTML = filtered.map(ed => `
+        <div class="print-card bg-white rounded-xl border border-slate-200/90 p-5 flex flex-col justify-between gap-3">
+          <div>
+            <span class="text-xs font-semibold text-accent-600">${escapeHtml(ed.date)}</span>
+            <h3 class="text-base font-semibold text-slate-900 mt-1">${escapeHtml(ed.degree)}</h3>
+            <p class="text-sm font-medium text-slate-700 mt-0.5">${escapeHtml(ed.field)}</p>
+          </div>
+          <p class="text-xs sm:text-sm text-slate-500 pt-2 border-t border-slate-100">${escapeHtml(ed.institution)}</p>
+        </div>
+      `).join("");
+      return filtered.length;
+    }
+
+    // Render Teaching
+    function renderTeaching() {
+      const filtered = SITE_DATA.teaching.filter(t =>
+        matchesQuery([t.role, t.course, t.institution, t.terms])
+      );
+      const sec = document.getElementById("teaching");
+      const container = document.getElementById("teaching-container");
+      if (filtered.length === 0 && state.query) {
+        sec.classList.add("hidden");
+        return 0;
+      }
+      sec.classList.remove("hidden");
+      container.innerHTML = filtered.map(t => `
+        <div class="print-card bg-white rounded-xl border border-slate-200/90 p-4 space-y-1">
+          <div class="text-xs font-semibold text-accent-600">${escapeHtml(t.role)}</div>
+          <h3 class="text-sm font-semibold text-slate-900">${escapeHtml(t.course)}</h3>
+          <p class="text-xs text-slate-500">${escapeHtml(t.terms)}</p>
+        </div>
+      `).join("");
+      return filtered.length;
+    }
+
+    // Render Technical Reports
+    function renderReports() {
+      const filtered = SITE_DATA.reports.filter(r =>
+        matchesQuery([r.title, r.details, r.date])
+      );
+      const sec = document.getElementById("reports");
+      const container = document.getElementById("reports-container");
+      if (filtered.length === 0 && state.query) {
+        sec.classList.add("hidden");
+        return 0;
+      }
+      sec.classList.remove("hidden");
+      container.innerHTML = filtered.map((r, idx) => `
+        <div class="print-card bg-white rounded-xl border border-slate-200/90 p-4 flex flex-col sm:flex-row sm:items-start justify-between gap-2">
+          <div class="flex items-start gap-3 min-w-0">
+            <span class="text-xs font-semibold text-slate-400 tabular-nums mt-0.5 shrink-0 w-5">${idx + 1}.</span>
+            <div class="min-w-0">
+              <h3 class="text-sm font-semibold text-slate-900 leading-snug">${escapeHtml(r.title)}</h3>
+              <p class="text-xs sm:text-sm text-slate-600 mt-0.5">${highlightSelfName(r.details)}</p>
+            </div>
+          </div>
+          <span class="text-xs font-medium text-slate-500 pl-8 sm:pl-0 shrink-0">${escapeHtml(r.date)}</span>
+        </div>
+      `).join("");
+      return filtered.length;
+    }
+
+    // Render Media
+    function renderMedia() {
+      const filtered = SITE_DATA.media.filter(m =>
+        matchesQuery([m.title, m.date])
+      );
+      const sec = document.getElementById("media");
+      const container = document.getElementById("media-container");
+      if (filtered.length === 0 && state.query) {
+        sec.classList.add("hidden");
+        return 0;
+      }
+      sec.classList.remove("hidden");
+      container.innerHTML = filtered.map((m, idx) => `
+        <div class="print-card bg-white rounded-xl border border-slate-200/90 p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+          <div class="flex items-start gap-3 min-w-0">
+            <span class="text-xs font-semibold text-slate-400 tabular-nums mt-0.5 shrink-0 w-5">${idx + 1}.</span>
+            <p class="text-sm text-slate-800 leading-snug">${escapeHtml(m.title)}</p>
+          </div>
+          <span class="text-xs font-medium text-slate-500 pl-8 sm:pl-0 shrink-0">${escapeHtml(m.date)}</span>
+        </div>
+      `).join("");
+      return filtered.length;
+    }
+
+    // Render All
+    function renderAll() {
+      const counts = [
+        renderPublications(),
+        renderPatents(),
+        renderGrants(),
+        renderExperience(),
+        renderPresentations(),
+        renderEducation(),
+        renderTeaching(),
+        renderReports(),
+        renderMedia()
+      ];
+      const totalVisible = counts.reduce((a, b) => a + b, 0);
+
+      const statusEl = document.getElementById("search-status");
+      const noRes = document.getElementById("no-results-banner");
+      const clearBtn = document.getElementById("clear-search-btn");
+
+      if (state.query) {
+        clearBtn.classList.remove("hidden");
+        statusEl.textContent = totalVisible + (totalVisible === 1 ? " match" : " matches");
+        noRes.classList.toggle("hidden", totalVisible > 0);
+      } else {
+        clearBtn.classList.add("hidden");
+        statusEl.textContent = totalVisible + " entries";
+        noRes.classList.add("hidden");
+      }
+    }
+
+    // Bind Events
+    function initEvents() {
+      const searchInput = document.getElementById("global-search");
+      searchInput.addEventListener("input", e => {
+        state.query = e.target.value.trim();
+        renderAll();
+      });
+
+      document.getElementById("clear-search-btn").addEventListener("click", () => {
+        state.query = "";
+        searchInput.value = "";
+        renderAll();
+        searchInput.focus();
+      });
+
+      document.getElementById("reset-filters-btn").addEventListener("click", () => {
+        state.query = "";
+        state.pubFilter = "all";
+        state.patentFilter = "all";
+        state.presFilter = "all";
+        searchInput.value = "";
+        syncTabButtons("#pub-tabs", "data-pub-filter", "all");
+        syncTabButtons("#patent-tabs", "data-patent-filter", "all");
+        syncTabButtons("#pres-tabs", "data-pres-filter", "all");
+        renderAll();
+      });
+
+      function syncTabButtons(containerSel, attr, activeVal) {
+        document.querySelectorAll(containerSel + " .tab-btn").forEach(btn => {
+          const isActive = btn.getAttribute(attr) === activeVal;
+          btn.classList.toggle("active", isActive);
+          if (!isActive) {
+            btn.classList.add("bg-white", "text-slate-700");
+          } else {
+            btn.classList.remove("bg-white", "text-slate-700");
+          }
+        });
+      }
+
+      document.getElementById("pub-tabs").addEventListener("click", e => {
+        const btn = e.target.closest(".tab-btn");
+        if (!btn) return;
+        state.pubFilter = btn.getAttribute("data-pub-filter");
+        syncTabButtons("#pub-tabs", "data-pub-filter", state.pubFilter);
+        renderAll();
+      });
+
+      document.getElementById("patent-tabs").addEventListener("click", e => {
+        const btn = e.target.closest(".tab-btn");
+        if (!btn) return;
+        state.patentFilter = btn.getAttribute("data-patent-filter");
+        syncTabButtons("#patent-tabs", "data-patent-filter", state.patentFilter);
+        renderAll();
+      });
+
+      document.getElementById("pres-tabs").addEventListener("click", e => {
+        const btn = e.target.closest(".tab-btn");
+        if (!btn) return;
+        state.presFilter = btn.getAttribute("data-pres-filter");
+        syncTabButtons("#pres-tabs", "data-pres-filter", state.presFilter);
+        renderAll();
+      });
+
+      document.addEventListener("click", e => {
+        const btn = e.target.closest(".copy-btn");
+        if (!btn) return;
+        copyText(btn.getAttribute("data-copy-text"), btn.getAttribute("data-copy-label"));
+      });
+
+      document.getElementById("print-btn").addEventListener("click", () => {
+        window.print();
+      });
+
+      const mobileBtn = document.getElementById("mobile-menu-btn");
+      const mobileMenu = document.getElementById("mobile-menu");
+      const iconOpen = document.getElementById("menu-icon-open");
+      const iconClose = document.getElementById("menu-icon-close");
+
+      mobileBtn.addEventListener("click", () => {
+        const isHidden = mobileMenu.classList.toggle("hidden");
+        mobileBtn.setAttribute("aria-expanded", String(!isHidden));
+        iconOpen.classList.toggle("hidden", !isHidden);
+        iconClose.classList.toggle("hidden", isHidden);
+      });
+
+      document.querySelectorAll(".mobile-nav-link").forEach(link => {
+        link.addEventListener("click", () => {
+          mobileMenu.classList.add("hidden");
+          mobileBtn.setAttribute("aria-expanded", "false");
+          iconOpen.classList.remove("hidden");
+          iconClose.classList.add("hidden");
+        });
+      });
+    }
+
+    // Boot
+    renderStats();
+    initEvents();
+    renderAll();
+  </script>
+</body>
+</html>
